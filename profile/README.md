@@ -1,101 +1,103 @@
 <p align="center">
-  <img src="../assets/welcome-to.png" />
+  <img src="../assets/relora.png" width="180" alt="Relora Labs Logo" />
 </p>
 
-# SlayerLabs
+<h1 align="center">Relora Labs</h1>
+
+<p align="center">
+Building scalable software systems, automation platforms, and modern development tools.
+</p>
+
+---
 
 ```bash
-> booting SlayerLabs...
-> loading modules: code, chaos, caffeine
-> status: building cool sh*t
+> booting Relora Labs...
+> loading modules: backend, systems, automation
+> status: shipping software
 ```
 
-Welcome to **SlayerLabs** where code gets written, broken, rebuilt, and occasionally *slayed*.
+## About
+
+Relora Labs is an independent software development lab focused on building modern, practical, and scalable systems.
+
+The organization explores:
+
+- Backend & distributed systems
+- Rust applications & tooling
+- Desktop applications (Tauri / TUI)
+- Web platforms & dashboards
+- IoT, relay control & hardware integrations
+- Automation infrastructure
+- Experimental ideas that may evolve into production-ready products
 
 ---
 
-## What is this?
-
-SlayerLabs is a playground for:
-
-* Systems & backend experiments
-* Desktop apps (Rust / Tauri / TUI)
-* Web apps & dashboards
-* IoT & hardware integrations
-* Random ideas that *might* become something serious
-
-If it compiles, it ships.
-If it doesn't, we debug at 2AM.
-
----
-
-## Tech Arsenal
+## Tech Stack
 
 ```txt
 Frontend:   Vue 3 + TypeScript
 Backend:    NestJS / Node.js
 Systems:    Rust
 Infra:      Docker / Linux / Raspberry Pi
-Other:      "whatever gets the job done"
+Database:   PostgreSQL / SQLite
+Cloud:      AWS / Self-hosted infrastructure
 ```
 
 ---
 
 ## Current Focus
 
-* Rust tooling & TUI apps
-* High-performance systems
-* Hardware control (relays, serial, IoT)
-* Clean architecture & monorepos
+- High-performance software systems
+- Rust ecosystem development
+- Operational management platforms
+- Real-time device & relay management
+- Monorepo architecture & automation
+- Scalable backend infrastructure
 
 ---
 
 ## Philosophy
 
 ```txt
-- Keep it simple
-- Build fast, refactor later
-- Learn in public
-- Break things → understand them → rebuild better
+- Build practical software
+- Keep systems maintainable
+- Learn by building
+- Automate repetitive work
+- Ship, improve, repeat
 ```
 
 ---
 
 ## Motto
 
-> “Stay rusty. Ship anyway.”
+> “Build systems that scale with ideas.”
 
 ---
 
 ## Maintainer
 
 **LazyDoomSlayer**
-Frontend dev → Systems explorer → Rust enjoyer
+
+Software Engineer focused on modern web systems, Rust tooling, backend infrastructure, and automation platforms.
 
 ---
 
 ## Repositories
 
-Expect:
+Inside this organization you'll find:
 
-* Half-finished ideas
-* Over-engineered experiments
-* Surprisingly useful tools
-
----
-
-## Disclaimer
-
-> SlayerLabs is an independent development lab focused on building practical, production-ready software. 
-> 
-> Started as a solo-driven initiative, now evolving with collaborators across development, testing, and deployment.
-
+- Production-oriented experiments
+- Internal tooling
+- Infrastructure projects
+- Automation systems
+- Open-source utilities
+- Long-term software products
 
 ---
 
 ## Status
 
 ```bash
-> SlayerLabs is alive
+> Relora Labs is online
 > building...
 ```
