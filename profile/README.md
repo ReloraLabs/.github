@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/relora.png" alt="Relora Labs Logo" />
+  <img src="../assets/relora.png" width="240" alt="Relora Labs Logo" />
 </p>
 
 <h1 align="center">Relora Labs</h1>
