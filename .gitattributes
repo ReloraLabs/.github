@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# Windows command scripts use CRLF on both platforms.
+*.bat text eol=crlf
+*.cmd text eol=crlf
